@@ -1,6 +1,7 @@
 {
   "name": "think-in-sync",
   "private": true,
+  "packageManager": "pnpm@12.9.0",
   "type": "module",
   "scripts": {
     "dev": "react-router dev",
